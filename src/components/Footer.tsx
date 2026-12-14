@@ -61,7 +61,7 @@ export default function Footer() {
             ))}
           </nav>
           <span className="label">Kreuzberg, Berlin</span>
-          <p className="label">© {new Date().getFullYear()} Hinterhof Coffee</p>
+          <p className="label">© {new Date().getFullYear()} Hinterhof Coffee · <a className="link-draw" href="https://offset-berlin.com/">Website by OFFSET</a></p>
         </div>
         <InkWordmark className="footer-wordmark" letters="sky" />
       </div>
